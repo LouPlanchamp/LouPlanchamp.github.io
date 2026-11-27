@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lou Planchamp — science outreach &amp; neuroscience</title>
+<meta name="description" content="Lou Planchamp, neuroscientist by training and science communicator, coordinating CERN's local educational activities. Available from May 2027.">
+<meta property="og:title" content="Lou Planchamp — science outreach">
+<meta property="og:description" content="Neuroscientist by training, science communicator by trade. Available from May 2027 in Geneva.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://louplanchamp.github.io/en/">
+<link rel="alternate" hreflang="en" href="https://louplanchamp.github.io/en/">
+<link rel="alternate" hreflang="fr" href="https://louplanchamp.github.io/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0e1330;--paper:#f2f0ea;--cyan:#4fd1e8;--coral:#ff7a59;--yellow:#ffd23f;--muted:#c9c7c0}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:Inter,system-ui,sans-serif;line-height:1.55;overflow-x:hidden}
+a{color:var(--cyan)}a:hover{color:#9be7f4}
+a:focus-visible{outline:3px solid var(--yellow);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1120px;margin:0 auto;padding-left:32px;padding-right:32px}
+.display{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;letter-spacing:-0.02em;margin:0}
+h2.display{font-size:clamp(38px,5vw,52px);line-height:1.05}
+.kicker{margin:0 0 8px;font-size:14px;letter-spacing:.1em;text-transform:uppercase}
+header.top{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;padding-top:24px;padding-bottom:24px}
+header.top nav{display:flex;flex-wrap:wrap;gap:4px}
+header.top nav a{padding:12px 14px;color:var(--paper);text-decoration:none}
+header.top nav a.lang{border:1px solid rgba(242,240,234,.3);border-radius:999px;padding:10px 14px}
+.logo{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:22px;color:var(--paper);text-decoration:none}
+.hero{display:flex;flex-wrap:wrap;gap:48px;align-items:center;padding-top:56px;padding-bottom:72px}
+.hero-text{flex:999 1 540px;min-width:0;display:flex;flex-direction:column;gap:22px;position:relative;z-index:1}
+.dispo{align-self:flex-start;display:inline-flex;align-items:center;gap:10px;padding:8px 16px;border-radius:999px;background:rgba(255,210,63,.14);color:#ffe38a;font-weight:600;font-size:15px}
+.dispo i{width:9px;height:9px;border-radius:50%;background:var(--yellow);display:block}
+.hero h1{font-size:clamp(52px,8vw,104px);line-height:.95;letter-spacing:-.03em}
+.lead{margin:0;font-size:20px;color:#d7d5ce;max-width:600px}
+.lead strong{color:var(--paper);font-weight:600}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{padding:14px 22px;border-radius:999px;text-decoration:none;font-weight:600;border:1.5px solid var(--paper);color:var(--paper)}
+.btn.solid{background:var(--paper);color:var(--ink)}
+.btn.solid:hover{background:#fff;color:var(--ink)}
+.circles{flex:1 1 300px;height:340px;position:relative;min-width:280px}
+.circles div{position:absolute;width:220px;height:220px;border-radius:50%;mix-blend-mode:screen}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;padding-bottom:96px}
+.stat{padding:22px 24px;border-radius:16px;background:rgba(242,240,234,.06);border:1px solid rgba(242,240,234,.14)}
+.stat b{display:block;font-family:'Bricolage Grotesque',sans-serif;font-size:44px;line-height:1;font-weight:800}
+.stat span{display:block;margin-top:8px;color:var(--muted)}
+section.block{padding-top:96px;padding-bottom:96px}
+.cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:40px 32px;margin-top:40px}
+.case{position:relative;padding:14px 0 0 14px}
+.case>.sheet{position:absolute;inset:0 14px 14px 0;border-radius:18px}
+.case>.card{position:relative;height:100%;background:var(--paper);color:var(--ink);border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:12px}
+.card h3{margin:0;font-family:'Bricolage Grotesque',sans-serif;font-size:24px;line-height:1.15}
+.card p{margin:0;color:#2a2f45}
+.card .tag{font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:#4a4f66}
+.card .role{font-size:15px;padding-top:12px;border-top:1px solid #d9d6cc}
+.card .role b{color:var(--ink)}
+.card a{color:#1a5f70}
+.c1{background:rgba(79,209,232,.35)}.c2{background:rgba(255,122,89,.38)}.c3{background:rgba(255,210,63,.4)}
+.quote{border-top:1px solid rgba(242,240,234,.2);padding-top:40px;padding-bottom:96px;margin:0}
+.quote p{margin:0}
+.quote .big{font-family:'Bricolage Grotesque',sans-serif;font-weight:600;font-size:clamp(28px,3.6vw,42px);line-height:1.2;letter-spacing:-.01em;max-width:900px}
+.quote .big span{color:var(--coral)}
+.quote .small{margin-top:16px;color:#a9a7a0}
+.band{background:rgba(79,209,232,.08)}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:40px}
+.skill{padding:22px 24px;border-radius:16px;background:rgba(242,240,234,.07);border:1px solid rgba(242,240,234,.16)}
+.skill h3{margin:0 0 8px;font-size:18px}
+.skill p{margin:0;color:var(--muted);font-size:15px}
+.langs{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.chip{padding:8px 14px;border-radius:999px;background:rgba(242,240,234,.08);color:#e4e2db;font-size:14px}
+.cols{display:flex;flex-wrap:wrap;gap:56px;margin-top:40px}
+.col{flex:1 1 420px;min-width:0}
+.col h3{margin:0 0 16px;font-size:14px;letter-spacing:.1em;text-transform:uppercase;color:var(--cyan)}
+ol.tl{list-style:none;margin:0;padding:0;border-left:2px solid rgba(242,240,234,.2)}
+ol.tl li{padding:0 0 22px 22px;position:relative}
+ol.tl li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--ink);border:2px solid var(--cyan)}
+ol.tl .d{font-size:13px;color:var(--cyan)}
+ol.tl .t{font-weight:600;margin-top:2px}
+ol.tl .s{color:var(--muted);font-size:15px;margin-top:2px}
+.pub{margin-top:32px;padding:22px 24px;border-radius:16px;border:1px solid rgba(255,122,89,.5);background:rgba(255,122,89,.08)}
+.pub p{margin:0}.pub .k{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--coral);margin-bottom:8px}
+.pub .ref{color:#e4e2db;font-size:15px}
+.perso{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+footer{background:var(--paper);color:var(--ink);padding:88px 0 48px}
+footer h2{font-size:clamp(40px,6vw,72px)!important;letter-spacing:-.03em;line-height:1}
+footer .btn{border-color:var(--ink);color:var(--ink)}
+footer .btn.solid{background:var(--ink);color:var(--paper)}
+footer .btn.solid:hover{background:#1c2450;color:var(--paper)}
+footer .fine{margin:32px 0 0;font-size:14px;color:#4a4f66}
+footer p.sub{margin:0;font-size:18px;color:#2a2f45;max-width:640px}
+@media (max-width:600px){.wrap{padding-left:20px;padding-right:20px}.circles{display:none}}
+</style>
+</head>
+<body>
+
+<header class="top wrap">
+<a class="logo" href="#haut">lou.</a>
+<nav aria-label="Main navigation">
+<a href="#projets">Projects</a>
+<a href="#competences">Skills</a>
+<a href="#parcours">Background</a>
+<a href="#contact">Contact</a>
+<a class="lang" href="../" hreflang="fr" lang="fr">FR</a>
+</nav>
+</header>
+
+<main>
+<section id="haut" class="hero wrap">
+<div class="hero-text">
+<p class="dispo"><i aria-hidden="true"></i>Available from May 2027 · Geneva area</p>
+<h1 class="display">Lou<br>Planchamp</h1>
+<p class="lead">Neuroscientist by training, science communicator by trade. Since 2024, I have coordinated <strong>CERN's local educational activities</strong>: school programmes, teacher training and public events.</p>
+<p class="lead">I'm looking for my next role in <strong>science outreach</strong>, <strong>educational programme coordination</strong> or <strong>science communication</strong>.</p>
+<div class="btns">
+<a class="btn solid" href="mailto:lou.planchamp@gmail.com">Get in touch</a>
+<a class="btn" href="mailto:lou.planchamp@gmail.com?subject=CV%20request">Request my CV</a>
+<a class="btn" href="https://www.linkedin.com/in/lou-planchamp/">LinkedIn</a>
+</div>
+</div>
+<div class="circles" aria-hidden="true">
+<div style="left:0;top:30px;background:rgba(79,209,232,.55)"></div>
+<div style="left:90px;top:0;background:rgba(255,122,89,.55)"></div>
+<div style="left:60px;top:110px;background:rgba(255,210,63,.5)"></div>
+</div>
+</section>
+
+<div class="stats wrap">
+<div class="stat"><b>~30</b><span>classes supported in the “Dans la peau de scientifiques” programme</span></div>
+<div class="stat"><b>~1 000</b><span>teachers receiving my educational offers newsletter</span></div>
+<div class="stat"><b>3</b><span>partner regions: Geneva, Ain and Haute-Savoie</span></div>
+</div>
+
+<section id="projets" class="block wrap" style="padding-top:0">
+<p class="kicker" style="color:var(--cyan)">Layer 1</p>
+<h2 class="display">What I make</h2>
+<div class="cases">
+
+<article class="case"><div class="sheet c1" aria-hidden="true"></div><div class="card">
+<p class="tag">School programme · CERN</p>
+<h3>Dans la peau de scientifiques <span style="font-weight:600;font-size:16px">(“In scientists’ shoes”)</span></h3>
+<p>Letting around thirty classes from Geneva, Ain and Haute-Savoie experience the scientific method, from the first training session to the final conference at CERN.</p>
+<p class="role"><b>My role:</b> partnerships, registrations, teaching kits, teacher training, visits, final conference and evaluation surveys.</p>
+</div></article>
+
+<article class="case"><div class="sheet c2" aria-hidden="true"></div><div class="card">
+<p class="tag">Material design · Primary school</p>
+<h3>The layered visit booklet</h3>
+<p>Keeping primary pupils engaged throughout CERN's general tour: an A5 booklet whose tracing-paper and cut-out pages build on each other, step by step.</p>
+<p class="role"><b>My role:</b> idea, educational design and fabrication with a Cricut.</p>
+</div></article>
+
+<article class="case"><div class="sheet c3" aria-hidden="true"></div><div class="card">
+<p class="tag">Gender equality in STEM</p>
+<h3>Girls in ICT &amp; Swiss TecLadies</h3>
+<p>Getting girls excited about tech: a day of workshops for 12–16-year-olds at CERN Science Gateway (artificial intelligence, machine learning, coding on micro:bit) and hosting 48 Swiss TecLadies participants.</p>
+<p class="role"><b>My role:</b> organisation, coordinating coaches and speakers, visit programme.</p>
+</div></article>
+
+<article class="case"><div class="sheet c1" aria-hidden="true"></div><div class="card">
+<p class="tag">Event · Secondary students</p>
+<h3>Partage ta science</h3>
+<p>An evening modelled on a scientific conference, where students from Geneva and the Pays de Gex present their final-year projects at CERN Science Gateway.</p>
+<p class="role"><b>My role:</b> coordinating the event, the students and the partners.</p>
+</div></article>
+
+<article class="case"><div class="sheet c2" aria-hidden="true"></div><div class="card">
+<p class="tag">Communication · Teachers</p>
+<h3>Talking to teachers</h3>
+<p>The educational offers newsletter, sent three times a year to around 1,000 teachers, and the educational activity pages on voisins.cern.</p>
+<p class="role"><b>My role:</b> writing, updating the pages and sending.</p>
+</div></article>
+
+<article class="case"><div class="sheet c3" aria-hidden="true"></div><div class="card">
+<p class="tag">Popular science · Neuroscience</p>
+<h3>The brain on video</h3>
+<p>Videos on brain imaging for the children taking part in my master's study, then a weekly neuroanatomy Instagram account for first-year students.</p>
+<p class="role"><b>See:</b> <a href="https://www.instagram.com/neuroanat_b1_unige/">@neuroanat_b1_unige</a></p>
+</div></article>
+
+</div>
+</section>
+
+<section class="wrap" aria-label="Why I do this job">
+<blockquote class="quote">
+<p class="big">Meeting the people behind the science is what makes it accessible and what builds trust. <span>That's why I do this job.</span></p>
+<p class="small">I also train CERN guides, a community of enthusiasts from all over the world.</p>
+</blockquote>
+</section>
+
+<section id="competences" class="band">
+<div class="block wrap">
+<p class="kicker" style="color:var(--coral)">Layer 2</p>
+<h2 class="display">What I can do</h2>
+<div class="skills">
+<div class="skill"><h3>Science outreach and communication</h3><p>Educational programmes, workshops, guided tours, content creation and popular science for all ages.</p></div>
+<div class="skill"><h3>Programme and event coordination</h3><p>Planning, school and institutional partners in Switzerland and France, speakers and guides.</p></div>
+<div class="skill"><h3>Project management and evaluation</h3><p>Organisation, teamwork, satisfaction surveys, reports and impact evaluation.</p></div>
+<div class="skill"><h3>Research and data</h3><p>Experimental design, psychological testing, data processing and analysis.</p></div>
+</div>
+<div class="langs">
+<span class="chip">French: native</span>
+<span class="chip">English: C1</span>
+<span class="chip">Spanish: basic</span>
+<span class="chip">Sign language: self-taught</span>
+</div>
+</div>
+</section>
+
+<section id="parcours" class="block wrap">
+<p class="kicker" style="color:var(--yellow)">Layer 3</p>
+<h2 class="display">From brains to particles</h2>
+<div class="cols">
+<div class="col">
+<h3>Experience</h3>
+<ol class="tl">
+<li><div class="d">Since May 2024</div><div class="t">CERN · Local Educational Activities and Events Coordinator</div><div class="s">Education, Communication &amp; Outreach group</div></li>
+<li><div class="d">Dec 2023 – Apr 2024</div><div class="t">University of Geneva · Science communication intern</div><div class="s">Maurice Chalumeau Centre for Sexuality Studies</div></li>
+<li><div class="d">Sep 2023 – Jan 2024</div><div class="t">University of Geneva · Communication and events intern</div><div class="s">Digital Transformation Office</div></li>
+<li><div class="d">Sep 2021 – Nov 2023</div><div class="t">University of Geneva · Research assistant</div><div class="s">Virtual-reality neurofeedback to help children with attention difficulties</div></li>
+<li><div class="d">2020 – 2021</div><div class="t">University of Geneva · Research and teaching assistant</div><div class="s">Applied Psychology Lab</div></li>
+<li><div class="d">Since 2015</div><div class="t">Private tutor</div><div class="s">School support and neuroanatomy tutoring</div></li>
+</ol>
+</div>
+<div class="col">
+<h3>Education</h3>
+<ol class="tl">
+<li><div class="d">2023 – 2024</div><div class="t">DAS in Communication Management · HEG Geneva</div><div class="s">Final project on how scientists communicate with the public</div></li>
+<li><div class="d">2021 – 2023</div><div class="t">MSc in Neuroscience · University of Geneva</div></li>
+<li><div class="d">2018 – 2021</div><div class="t">BSc in Psychology · University of Geneva</div></li>
+</ol>
+<div class="pub">
+<p class="k">Publication</p>
+<p class="ref">Guedj, C., Tyrand, R., Badier, E., <strong>Planchamp, L.</strong>, et al. (2023). Self-regulation of attention in children in a virtual classroom environment: a feasibility study. <em>Bioengineering</em>, 10(12), 1352. <a href="https://doi.org/10.3390/bioengineering10121352">Read the article</a></p>
+</div>
+</div>
+</div>
+<h3 style="margin:56px 0 0;font-size:14px;letter-spacing:.1em;text-transform:uppercase;color:var(--cyan)">Outside work</h3>
+<div class="perso">
+<span class="chip">Committed to the environment and gender equality</span>
+<span class="chip">Member of ART21, a Swiss association for Down syndrome</span>
+<span class="chip">Crafts and Cricut</span>
+<span class="chip">Music and theatre</span>
+<span class="chip">Reading</span>
+<span class="chip">Winter sports and the lake</span>
+</div>
+</section>
+</main>
+
+<footer id="contact">
+<div class="wrap" style="display:flex;flex-direction:column;gap:24px">
+<h2 class="display">Let's work together?</h2>
+<p class="sub">I'm available from May 2027 for a role in Geneva or the surrounding area. Drop me a line and I'll send you my CV.</p>
+<div class="btns">
+<a class="btn solid" href="mailto:lou.planchamp@gmail.com">lou.planchamp@gmail.com</a>
+<a class="btn" href="https://www.linkedin.com/in/lou-planchamp/">LinkedIn</a>
+<a class="btn" href="https://github.com/LouPlanchamp">GitHub</a>
+</div>
+<p class="fine">© 2026 Lou Planchamp · elle/she · <a href="../" hreflang="fr" style="color:#1a5f70">Version française</a></p>
+</div>
+</footer>
+
+</body>
+</html>
