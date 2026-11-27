@@ -3,158 +3,263 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lou Planchamp — neurosciences &amp; médiation scientifique</title>
-<meta name="description" content="Lou Planchamp, neuroscientifique de formation et médiatrice scientifique au CERN : projets éducatifs, parcours et notes de terrain.">
-<meta property="og:title" content="Lou Planchamp">
-<meta property="og:description" content="Neurosciences, médiation scientifique et beaucoup de papier découpé.">
+<title>Lou Planchamp — médiation scientifique &amp; neurosciences</title>
+<meta name="description" content="Lou Planchamp, neuroscientifique de formation et médiatrice scientifique, coordinatrice des activités éducatives locales du CERN. Disponible dès mai 2027.">
+<meta property="og:title" content="Lou Planchamp — médiation scientifique">
+<meta property="og:description" content="Neuroscientifique de formation, médiatrice scientifique de métier. Disponible dès mai 2027 à Genève.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://louplanchamp.github.io/">
+<link rel="alternate" hreflang="en" href="https://louplanchamp.github.io/en/">
+<link rel="alternate" hreflang="fr" href="https://louplanchamp.github.io/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-body{margin:0;background:#0e1330}
-a{color:#4fd1e8}a:hover{color:#9be7f4}
+:root{--ink:#0e1330;--paper:#f2f0ea;--cyan:#4fd1e8;--coral:#ff7a59;--yellow:#ffd23f;--muted:#c9c7c0}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:Inter,system-ui,sans-serif;line-height:1.55;overflow-x:hidden}
+a{color:var(--cyan)}a:hover{color:#9be7f4}
+a:focus-visible{outline:3px solid var(--yellow);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1120px;margin:0 auto;padding-left:32px;padding-right:32px}
+.display{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;letter-spacing:-0.02em;margin:0}
+h2.display{font-size:clamp(38px,5vw,52px);line-height:1.05}
+.kicker{margin:0 0 8px;font-size:14px;letter-spacing:.1em;text-transform:uppercase}
+header.top{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;padding-top:24px;padding-bottom:24px}
+header.top nav{display:flex;flex-wrap:wrap;gap:4px}
+header.top nav a{padding:12px 14px;color:var(--paper);text-decoration:none}
+header.top nav a.lang{border:1px solid rgba(242,240,234,.3);border-radius:999px;padding:10px 14px}
+.logo{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:22px;color:var(--paper);text-decoration:none}
+.hero{display:flex;flex-wrap:wrap;gap:48px;align-items:center;padding-top:56px;padding-bottom:72px}
+.hero-text{flex:999 1 540px;min-width:0;display:flex;flex-direction:column;gap:22px;position:relative;z-index:1}
+.dispo{align-self:flex-start;display:inline-flex;align-items:center;gap:10px;padding:8px 16px;border-radius:999px;background:rgba(255,210,63,.14);color:#ffe38a;font-weight:600;font-size:15px}
+.dispo i{width:9px;height:9px;border-radius:50%;background:var(--yellow);display:block}
+.hero h1{font-size:clamp(52px,8vw,104px);line-height:.95;letter-spacing:-.03em}
+.lead{margin:0;font-size:20px;color:#d7d5ce;max-width:600px}
+.lead strong{color:var(--paper);font-weight:600}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{padding:14px 22px;border-radius:999px;text-decoration:none;font-weight:600;border:1.5px solid var(--paper);color:var(--paper)}
+.btn.solid{background:var(--paper);color:var(--ink)}
+.btn.solid:hover{background:#fff;color:var(--ink)}
+.circles{flex:1 1 300px;height:340px;position:relative;min-width:280px}
+.circles div{position:absolute;width:220px;height:220px;border-radius:50%;mix-blend-mode:screen}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;padding-bottom:96px}
+.stat{padding:22px 24px;border-radius:16px;background:rgba(242,240,234,.06);border:1px solid rgba(242,240,234,.14)}
+.stat b{display:block;font-family:'Bricolage Grotesque',sans-serif;font-size:44px;line-height:1;font-weight:800}
+.stat span{display:block;margin-top:8px;color:var(--muted)}
+section.block{padding-top:96px;padding-bottom:96px}
+.cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:40px 32px;margin-top:40px}
+.case{position:relative;padding:14px 0 0 14px}
+.case>.sheet{position:absolute;inset:0 14px 14px 0;border-radius:18px}
+.case>.card{position:relative;height:100%;background:var(--paper);color:var(--ink);border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:12px}
+.card h3{margin:0;font-family:'Bricolage Grotesque',sans-serif;font-size:24px;line-height:1.15}
+.card p{margin:0;color:#2a2f45}
+.card .tag{font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:#4a4f66}
+.card .role{font-size:15px;padding-top:12px;border-top:1px solid #d9d6cc}
+.card .role b{color:var(--ink)}
+.card a{color:#1a5f70}
+.c1{background:rgba(79,209,232,.35)}.c2{background:rgba(255,122,89,.38)}.c3{background:rgba(255,210,63,.4)}
+.quote{border-top:1px solid rgba(242,240,234,.2);padding-top:40px;padding-bottom:96px;margin:0}
+.quote p{margin:0}
+.quote .big{font-family:'Bricolage Grotesque',sans-serif;font-weight:600;font-size:clamp(28px,3.6vw,42px);line-height:1.2;letter-spacing:-.01em;max-width:900px}
+.quote .big span{color:var(--coral)}
+.quote .small{margin-top:16px;color:#a9a7a0}
+.band{background:rgba(79,209,232,.08)}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:40px}
+.skill{padding:22px 24px;border-radius:16px;background:rgba(242,240,234,.07);border:1px solid rgba(242,240,234,.16)}
+.skill h3{margin:0 0 8px;font-size:18px}
+.skill p{margin:0;color:var(--muted);font-size:15px}
+.langs{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.chip{padding:8px 14px;border-radius:999px;background:rgba(242,240,234,.08);color:#e4e2db;font-size:14px}
+.cols{display:flex;flex-wrap:wrap;gap:56px;margin-top:40px}
+.col{flex:1 1 420px;min-width:0}
+.col h3{margin:0 0 16px;font-size:14px;letter-spacing:.1em;text-transform:uppercase;color:var(--cyan)}
+ol.tl{list-style:none;margin:0;padding:0;border-left:2px solid rgba(242,240,234,.2)}
+ol.tl li{padding:0 0 22px 22px;position:relative}
+ol.tl li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--ink);border:2px solid var(--cyan)}
+ol.tl .d{font-size:13px;color:var(--cyan)}
+ol.tl .t{font-weight:600;margin-top:2px}
+ol.tl .s{color:var(--muted);font-size:15px;margin-top:2px}
+.pub{margin-top:32px;padding:22px 24px;border-radius:16px;border:1px solid rgba(255,122,89,.5);background:rgba(255,122,89,.08)}
+.pub p{margin:0}.pub .k{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--coral);margin-bottom:8px}
+.pub .ref{color:#e4e2db;font-size:15px}
+.perso{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+footer{background:var(--paper);color:var(--ink);padding:88px 0 48px}
+footer h2{font-size:clamp(40px,6vw,72px)!important;letter-spacing:-.03em;line-height:1}
+footer .btn{border-color:var(--ink);color:var(--ink)}
+footer .btn.solid{background:var(--ink);color:var(--paper)}
+footer .btn.solid:hover{background:#1c2450;color:var(--paper)}
+footer .fine{margin:32px 0 0;font-size:14px;color:#4a4f66}
+footer p.sub{margin:0;font-size:18px;color:#2a2f45;max-width:640px}
+@media (max-width:600px){.wrap{padding-left:20px;padding-right:20px}.circles{display:none}}
 </style>
-<style>html{scroll-behavior:smooth}a:focus-visible{outline:3px solid #ffd23f;outline-offset:3px;border-radius:6px}</style>
 </head>
 <body>
-<div style="font-family: Inter, system-ui, sans-serif; color: #f2f0ea; background: #0e1330; min-height: 100vh; overflow: hidden">
 
-<header style="max-width: 1120px; margin: 0 auto; padding: 24px 32px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center">
-<a href="#haut" style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 22px; color: #f2f0ea; text-decoration: none">lou.</a>
-<nav aria-label="Navigation principale" style="display: flex; flex-wrap: wrap; gap: 4px">
-<a href="#calque-projets" style="padding: 12px 14px; color: #f2f0ea; text-decoration: none">Projets</a>
-<a href="#calque-parcours" style="padding: 12px 14px; color: #f2f0ea; text-decoration: none">Parcours</a>
-<a href="#calque-notes" style="padding: 12px 14px; color: #f2f0ea; text-decoration: none">Notes</a>
-<a href="#contact" style="padding: 12px 14px; color: #f2f0ea; text-decoration: none">Contact</a>
+<header class="top wrap">
+<a class="logo" href="#haut">lou.</a>
+<nav aria-label="Navigation principale">
+<a href="#projets">Projets</a>
+<a href="#competences">Compétences</a>
+<a href="#parcours">Parcours</a>
+<a href="#contact">Contact</a>
+<a class="lang" href="en/" hreflang="en" lang="en">EN</a>
 </nav>
 </header>
 
-<section id="haut" style="position: relative; max-width: 1120px; margin: 0 auto; padding: 72px 32px 112px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
-<div style="flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 24px; position: relative; z-index: 1">
-<h1 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(52px, 8vw, 104px); line-height: 0.95; letter-spacing: -0.03em">Lou<br>Planchamp</h1>
-<p style="margin: 0; font-size: 20px; line-height: 1.55; max-width: 580px; color: #d7d5ce">Neuroscientifique de formation, médiatrice scientifique de métier. Au CERN, je crée des passerelles entre scientifiques, enseignant·e·s, élèves et grand public. Je conçois des visites, du matériel et des programmes qui rendent la science concrète.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 10px">
-<span style="padding: 8px 14px; border-radius: 999px; background: rgba(79,209,232,0.16); color: #9be7f4; font-size: 14px; font-weight: 500">Activités éducatives · CERN</span>
-<span style="padding: 8px 14px; border-radius: 999px; background: rgba(255,122,89,0.16); color: #ffb39f; font-size: 14px; font-weight: 500">Neurosciences · UNIGE</span>
-<span style="padding: 8px 14px; border-radius: 999px; background: rgba(255,210,63,0.16); color: #ffe38a; font-size: 14px; font-weight: 500">Communication scientifique</span>
+<main>
+<section id="haut" class="hero wrap">
+<div class="hero-text">
+<p class="dispo"><i aria-hidden="true"></i>Disponible dès mai 2027 · Genève et région</p>
+<h1 class="display">Lou<br>Planchamp</h1>
+<p class="lead">Neuroscientifique de formation, médiatrice scientifique de métier. Depuis 2024, je coordonne les <strong>activités éducatives locales du CERN</strong> : programmes scolaires, formations d'enseignant·e·s et événements grand public.</p>
+<p class="lead">Je cherche mon prochain poste en <strong>médiation scientifique</strong>, <strong>coordination de programmes éducatifs</strong> ou <strong>communication scientifique</strong>.</p>
+<div class="btns">
+<a class="btn solid" href="mailto:lou.planchamp@gmail.com">Me contacter</a>
+<a class="btn" href="mailto:lou.planchamp@gmail.com?subject=Demande%20de%20CV">Recevoir mon CV</a>
+<a class="btn" href="https://www.linkedin.com/in/lou-planchamp/">LinkedIn</a>
 </div>
 </div>
-<div aria-hidden="true" style="flex: 1 1 300px; height: 340px; position: relative; min-width: 280px">
-<div style="position: absolute; left: 0; top: 30px; width: 220px; height: 220px; border-radius: 50%; background: rgba(79,209,232,0.55); mix-blend-mode: screen"></div>
-<div style="position: absolute; left: 90px; top: 0; width: 220px; height: 220px; border-radius: 50%; background: rgba(255,122,89,0.55); mix-blend-mode: screen"></div>
-<div style="position: absolute; left: 60px; top: 110px; width: 220px; height: 220px; border-radius: 50%; background: rgba(255,210,63,0.5); mix-blend-mode: screen"></div>
-</div>
-</section>
-
-<section id="calque-projets" style="max-width: 1120px; margin: 0 auto; padding: 40px 32px 96px; display: flex; flex-direction: column; gap: 40px">
-<div style="display: flex; flex-direction: column; gap: 8px">
-<p style="margin: 0; font-size: 14px; letter-spacing: 0.1em; text-transform: uppercase; color: #4fd1e8">Calque 1</p>
-<h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 52px; letter-spacing: -0.02em">Ce que je fabrique</h2>
-</div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px 32px">
-
-<article style="position: relative; padding: 14px 0 0 14px">
-<div aria-hidden="true" style="position: absolute; inset: 0 14px 14px 0; border-radius: 18px; background: rgba(79,209,232,0.35)"></div>
-<div style="position: relative; height: 100%; box-sizing: border-box; background: #f2f0ea; color: #0e1330; border-radius: 18px; padding: 26px; display: flex; flex-direction: column; gap: 12px">
-<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 24px">Le carnet à superpositions</h3>
-<p style="margin: 0; line-height: 1.55; color: #2a2f45">Pages calques et découpes Cricut qui s'empilent au fil de la visite générale du CERN. Pour les élèves du primaire.</p>
-</div>
-</article>
-
-<article style="position: relative; padding: 14px 0 0 14px">
-<div aria-hidden="true" style="position: absolute; inset: 0 14px 14px 0; border-radius: 18px; background: rgba(255,122,89,0.38)"></div>
-<div style="position: relative; height: 100%; box-sizing: border-box; background: #f2f0ea; color: #0e1330; border-radius: 18px; padding: 26px; display: flex; flex-direction: column; gap: 12px">
-<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 24px">Dans la peau de scientifiques</h3>
-<p style="margin: 0; line-height: 1.55; color: #2a2f45">Une trentaine de classes entre Genève, l'Ain et la Haute-Savoie : formations des enseignant·e·s, mallettes, visites et conférence finale au CERN.</p>
-</div>
-</article>
-
-<article style="position: relative; padding: 14px 0 0 14px">
-<div aria-hidden="true" style="position: absolute; inset: 0 14px 14px 0; border-radius: 18px; background: rgba(255,210,63,0.4)"></div>
-<div style="position: relative; height: 100%; box-sizing: border-box; background: #f2f0ea; color: #0e1330; border-radius: 18px; padding: 26px; display: flex; flex-direction: column; gap: 12px">
-<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 24px">Girls in ICT</h3>
-<p style="margin: 0; line-height: 1.55; color: #2a2f45">Une journée au Portail de la science pour des filles de 12 à 16 ans : intelligence artificielle, machine learning et code sur micro:bit, avec des coachs passionnées.</p>
-</div>
-</article>
-
-<article style="position: relative; padding: 14px 0 0 14px">
-<div aria-hidden="true" style="position: absolute; inset: 0 14px 14px 0; border-radius: 18px; background: rgba(79,209,232,0.35)"></div>
-<div style="position: relative; height: 100%; box-sizing: border-box; background: #f2f0ea; color: #0e1330; border-radius: 18px; padding: 26px; display: flex; flex-direction: column; gap: 12px">
-<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 24px">Partage ta science</h3>
-<p style="margin: 0; line-height: 1.55; color: #2a2f45">Une soirée calquée sur un colloque scientifique, où des élèves de Genève et du Pays de Gex présentent leurs travaux de fin d'études au CERN.</p>
-</div>
-</article>
-
-<article style="position: relative; padding: 14px 0 0 14px">
-<div aria-hidden="true" style="position: absolute; inset: 0 14px 14px 0; border-radius: 18px; background: rgba(255,122,89,0.38)"></div>
-<div style="position: relative; height: 100%; box-sizing: border-box; background: #f2f0ea; color: #0e1330; border-radius: 18px; padding: 26px; display: flex; flex-direction: column; gap: 12px">
-<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 24px">Le cerveau en vidéo</h3>
-<p style="margin: 0; line-height: 1.55; color: #2a2f45">Des vidéos pour expliquer un protocole de neurofeedback à des publics variés, puis des formats courts de vulgarisation en neurosciences sur Instagram.</p>
-</div>
-</article>
-
-<article style="position: relative; padding: 14px 0 0 14px">
-<div aria-hidden="true" style="position: absolute; inset: 0 14px 14px 0; border-radius: 18px; background: rgba(255,210,63,0.4)"></div>
-<div style="position: relative; height: 100%; box-sizing: border-box; background: #f2f0ea; color: #0e1330; border-radius: 18px; padding: 26px; display: flex; flex-direction: column; gap: 12px">
-<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 24px">L'atelier du soir</h3>
-<p style="margin: 0; line-height: 1.55; color: #2a2f45">Dioramas façon LEGO, t-shirt en Python, découpes Cricut : les essais perso avant d'emmener une idée en classe.</p>
-</div>
-</article>
-
+<div class="circles" aria-hidden="true">
+<div style="left:0;top:30px;background:rgba(79,209,232,.55)"></div>
+<div style="left:90px;top:0;background:rgba(255,122,89,.55)"></div>
+<div style="left:60px;top:110px;background:rgba(255,210,63,.5)"></div>
 </div>
 </section>
 
-<section aria-label="Pourquoi je fais ça" style="max-width: 1120px; margin: 0 auto; padding: 0 32px 96px">
-<blockquote style="margin: 0; padding: 40px 0 0; border-top: 1px solid rgba(242,240,234,0.2); display: flex; flex-direction: column; gap: 16px">
-<p style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: clamp(28px, 3.6vw, 42px); line-height: 1.2; letter-spacing: -0.01em; max-width: 900px">Rencontrer les personnes derrière la science, c'est ce qui la rend accessible et ce qui construit la confiance. <span style="color: #ff7a59">C'est pour ça que je fais ce métier.</span></p>
-<p style="margin: 0; color: #a9a7a0">Avec les guides du CERN, une communauté de passionné·e·s venu·e·s du monde entier.</p>
+<div class="stats wrap">
+<div class="stat"><b>~30</b><span>classes accompagnées dans Dans la peau de scientifiques</span></div>
+<div class="stat"><b>~1 000</b><span>enseignant·e·s qui reçoivent ma newsletter des offres éducatives</span></div>
+<div class="stat"><b>3</b><span>territoires partenaires : Genève, l'Ain et la Haute-Savoie</span></div>
+</div>
+
+<section id="projets" class="block wrap" style="padding-top:0">
+<p class="kicker" style="color:var(--cyan)">Calque 1</p>
+<h2 class="display">Ce que je fabrique</h2>
+<div class="cases">
+
+<article class="case"><div class="sheet c1" aria-hidden="true"></div><div class="card">
+<p class="tag">Programme scolaire · CERN</p>
+<h3>Dans la peau de scientifiques</h3>
+<p>Faire vivre la démarche scientifique à une trentaine de classes de Genève, de l'Ain et de Haute-Savoie, de la première formation à la conférence finale au CERN.</p>
+<p class="role"><b>Mon rôle :</b> partenariats, inscriptions, mallettes pédagogiques, formations des enseignant·e·s, visites, conférence finale et questionnaires d'évaluation.</p>
+</div></article>
+
+<article class="case"><div class="sheet c2" aria-hidden="true"></div><div class="card">
+<p class="tag">Conception de matériel · Primaire</p>
+<h3>Le carnet à superpositions</h3>
+<p>Garder l'attention d'enfants de primaire pendant toute la visite générale du CERN : un carnet A5 dont les pages calques et découpées se complètent étape par étape.</p>
+<p class="role"><b>Mon rôle :</b> idée, conception pédagogique et fabrication à la Cricut.</p>
+</div></article>
+
+<article class="case"><div class="sheet c3" aria-hidden="true"></div><div class="card">
+<p class="tag">Égalité des genres en STEM</p>
+<h3>Girls in ICT &amp; Swiss TecLadies</h3>
+<p>Donner envie de tech aux filles : une journée d'ateliers pour les 12–16 ans au Portail de la science (intelligence artificielle, machine learning, code sur micro:bit) et l'accueil de 48 participantes Swiss TecLadies.</p>
+<p class="role"><b>Mon rôle :</b> organisation, coordination des coachs et des intervenant·e·s, programme de visite.</p>
+</div></article>
+
+<article class="case"><div class="sheet c1" aria-hidden="true"></div><div class="card">
+<p class="tag">Événement · Élèves du secondaire</p>
+<h3>Partage ta science</h3>
+<p>Une soirée calquée sur un colloque scientifique, où des élèves de Genève et du Pays de Gex présentent leurs travaux de fin d'études au Portail de la science.</p>
+<p class="role"><b>Mon rôle :</b> coordination de l'événement, des élèves et des partenaires.</p>
+</div></article>
+
+<article class="case"><div class="sheet c2" aria-hidden="true"></div><div class="card">
+<p class="tag">Communication · Enseignant·e·s</p>
+<h3>Parler aux enseignant·e·s</h3>
+<p>La newsletter des offres éducatives, envoyée trois fois par an à environ 1 000 enseignant·e·s, et les pages des activités éducatives sur voisins.cern.</p>
+<p class="role"><b>Mon rôle :</b> rédaction, mise à jour des pages et envoi.</p>
+</div></article>
+
+<article class="case"><div class="sheet c3" aria-hidden="true"></div><div class="card">
+<p class="tag">Vulgarisation · Neurosciences</p>
+<h3>Le cerveau en vidéo</h3>
+<p>Des vidéos sur l'imagerie cérébrale pour les enfants qui participaient à mon étude de master, puis un compte Instagram hebdomadaire de neuroanatomie pour les étudiant·e·s de première année.</p>
+<p class="role"><b>Voir :</b> <a href="https://www.instagram.com/neuroanat_b1_unige/">@neuroanat_b1_unige</a></p>
+</div></article>
+
+</div>
+</section>
+
+<section class="wrap" aria-label="Pourquoi je fais ce métier">
+<blockquote class="quote">
+<p class="big">Rencontrer les personnes derrière la science, c'est ce qui la rend accessible et ce qui construit la confiance. <span>C'est pour ça que je fais ce métier.</span></p>
+<p class="small">Je forme aussi les guides du CERN, une communauté de passionné·e·s venu·e·s du monde entier.</p>
 </blockquote>
 </section>
 
-<section id="calque-parcours" style="background: rgba(79,209,232,0.08); padding: 96px 32px">
-<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 56px">
-<div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
-<p style="margin: 0; font-size: 14px; letter-spacing: 0.1em; text-transform: uppercase; color: #ff7a59">Calque 2</p>
-<h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 52px; letter-spacing: -0.02em; line-height: 1">Du cerveau aux particules</h2>
-<p style="margin: 0; font-size: 18px; line-height: 1.65; color: #d7d5ce">Mon master m'a menée dans un labo du Campus Biotech, à tester un protocole de neurofeedback en réalité virtuelle pour des enfants avec un TDAH. J'y ai tourné mes premières vidéos pour expliquer la recherche, et je n'ai plus arrêté.</p>
-<p style="margin: 8px 0 0; font-size: 15px; line-height: 1.7; color: #c9c7c0">Master en neurosciences et bachelor en psychologie, Université de Genève<br>DAS en communication, HEG Genève</p>
+<section id="competences" class="band">
+<div class="block wrap">
+<p class="kicker" style="color:var(--coral)">Calque 2</p>
+<h2 class="display">Ce que je sais faire</h2>
+<div class="skills">
+<div class="skill"><h3>Médiation et communication scientifique</h3><p>Programmes éducatifs, ateliers, visites guidées, création de contenus et vulgarisation pour tous les âges.</p></div>
+<div class="skill"><h3>Coordination de programmes et d'événements</h3><p>Planification, partenaires scolaires et institutionnels en Suisse et en France, intervenant·e·s et guides.</p></div>
+<div class="skill"><h3>Gestion de projet et évaluation</h3><p>Organisation, travail d'équipe, questionnaires de satisfaction, bilans et évaluation d'impact.</p></div>
+<div class="skill"><h3>Recherche et données</h3><p>Conception expérimentale, tests psychologiques, traitement et analyse de données.</p></div>
 </div>
-<ol style="flex: 1 1 420px; min-width: 0; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px">
-<li style="padding: 18px 22px; border-radius: 14px; background: rgba(242,240,234,0.07); border: 1px solid rgba(242,240,234,0.16)"><p style="margin: 0; font-size: 13px; color: #4fd1e8">Depuis 2024</p><p style="margin: 4px 0 0; font-weight: 600">CERN</p><p style="margin: 4px 0 0; color: #c9c7c0">Activités éducatives locales : programmes scolaires, formation des enseignant·e·s et des guides, égalité des genres en STEM</p></li>
-<li style="padding: 18px 22px; border-radius: 14px; background: rgba(242,240,234,0.07); border: 1px solid rgba(242,240,234,0.16)"><p style="margin: 0; font-size: 13px; color: #4fd1e8">2023 – 2024</p><p style="margin: 4px 0 0; font-weight: 600">Centre Maurice Chalumeau, UNIGE</p><p style="margin: 4px 0 0; color: #c9c7c0">Stage en communication scientifique, vidéos hebdomadaires</p></li>
-<li style="padding: 18px 22px; border-radius: 14px; background: rgba(242,240,234,0.07); border: 1px solid rgba(242,240,234,0.16)"><p style="margin: 0; font-size: 13px; color: #4fd1e8">2023</p><p style="margin: 4px 0 0; font-weight: 600">Bureau de la transformation numérique, UNIGE</p><p style="margin: 4px 0 0; color: #c9c7c0">Stage en communication, hackathon Hackademia</p></li>
-<li style="padding: 18px 22px; border-radius: 14px; background: rgba(242,240,234,0.07); border: 1px solid rgba(242,240,234,0.16)"><p style="margin: 0; font-size: 13px; color: #4fd1e8">2021 – 2023</p><p style="margin: 4px 0 0; font-weight: 600">Campus Biotech, labo de neurosciences</p><p style="margin: 4px 0 0; color: #c9c7c0">Recherche de master : neurofeedback en réalité virtuelle</p></li>
-<li style="padding: 18px 22px; border-radius: 14px; background: rgba(242,240,234,0.07); border: 1px solid rgba(242,240,234,0.16)"><p style="margin: 0; font-size: 13px; color: #4fd1e8">2020</p><p style="margin: 4px 0 0; font-weight: 600">Université de Genève</p><p style="margin: 4px 0 0; color: #c9c7c0">Assistante de recherche et d'enseignement, psychologie appliquée</p></li>
+<div class="langs">
+<span class="chip">Français : langue maternelle</span>
+<span class="chip">Anglais : C1</span>
+<span class="chip">Espagnol : notions</span>
+<span class="chip">Langue des signes : autodidacte</span>
+</div>
+</div>
+</section>
+
+<section id="parcours" class="block wrap">
+<p class="kicker" style="color:var(--yellow)">Calque 3</p>
+<h2 class="display">Du cerveau aux particules</h2>
+<div class="cols">
+<div class="col">
+<h3>Expérience</h3>
+<ol class="tl">
+<li><div class="d">Depuis mai 2024</div><div class="t">CERN · Coordinatrice des activités et événements éducatifs locaux</div><div class="s">Groupe Education, Communication &amp; Outreach</div></li>
+<li><div class="d">Déc. 2023 – avr. 2024</div><div class="t">Université de Genève · Stage en communication scientifique</div><div class="s">Centre Maurice Chalumeau en sciences des sexualités</div></li>
+<li><div class="d">Sept. 2023 – janv. 2024</div><div class="t">Université de Genève · Stage en communication et événements</div><div class="s">Bureau de la transformation numérique</div></li>
+<li><div class="d">Sept. 2021 – nov. 2023</div><div class="t">Université de Genève · Assistante de recherche</div><div class="s">Neurofeedback en réalité virtuelle pour aider des enfants avec un trouble de l'attention</div></li>
+<li><div class="d">2020 – 2021</div><div class="t">Université de Genève · Assistante de recherche et d'enseignement</div><div class="s">Laboratoire de psychologie appliquée</div></li>
+<li><div class="d">Depuis 2015</div><div class="t">Enseignante privée et tutrice</div><div class="s">Soutien scolaire et tutorat en neuroanatomie</div></li>
 </ol>
 </div>
+<div class="col">
+<h3>Formation</h3>
+<ol class="tl">
+<li><div class="d">2023 – 2024</div><div class="t">DAS Responsable communication · HEG Genève</div><div class="s">Projet final sur la communication des scientifiques auprès du grand public</div></li>
+<li><div class="d">2021 – 2023</div><div class="t">Master en neurosciences · Université de Genève</div></li>
+<li><div class="d">2018 – 2021</div><div class="t">Bachelor en psychologie · Université de Genève</div></li>
+</ol>
+<div class="pub">
+<p class="k">Publication</p>
+<p class="ref">Guedj, C., Tyrand, R., Badier, E., <strong>Planchamp, L.</strong>, et al. (2023). Self-regulation of attention in children in a virtual classroom environment: a feasibility study. <em>Bioengineering</em>, 10(12), 1352. <a href="https://doi.org/10.3390/bioengineering10121352">Lire l'article</a></p>
+</div>
+</div>
+</div>
+<h3 style="margin:56px 0 0;font-size:14px;letter-spacing:.1em;text-transform:uppercase;color:var(--cyan)">En dehors du boulot</h3>
+<div class="perso">
+<span class="chip">Engagée pour l'environnement et l'égalité des genres</span>
+<span class="chip">Membre d'ART21, association romande de la trisomie 21</span>
+<span class="chip">Arts créatifs et Cricut</span>
+<span class="chip">Musique et théâtre</span>
+<span class="chip">Lecture</span>
+<span class="chip">Sports d'hiver et le lac</span>
+</div>
 </section>
+</main>
 
-<section id="calque-notes" style="max-width: 1120px; margin: 0 auto; padding: 96px 32px; display: flex; flex-direction: column; gap: 32px">
-<div style="display: flex; flex-direction: column; gap: 8px">
-<p style="margin: 0; font-size: 14px; letter-spacing: 0.1em; text-transform: uppercase; color: #ffd23f">Calque 3</p>
-<h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 52px; letter-spacing: -0.02em">Carnet de notes</h2>
+<footer id="contact">
+<div class="wrap" style="display:flex;flex-direction:column;gap:24px">
+<h2 class="display">On travaille ensemble ?</h2>
+<p class="sub">Je suis disponible dès mai 2027 pour un poste à Genève ou dans la région. Écrivez-moi, je vous envoie mon CV.</p>
+<div class="btns">
+<a class="btn solid" href="mailto:lou.planchamp@gmail.com">lou.planchamp@gmail.com</a>
+<a class="btn" href="https://www.linkedin.com/in/lou-planchamp/">LinkedIn</a>
+<a class="btn" href="https://github.com/LouPlanchamp">GitHub</a>
 </div>
-<div style="display: flex; flex-direction: column">
-<a href="#calque-notes" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding: 22px 0; border-top: 1px solid rgba(242,240,234,0.2); color: #f2f0ea; text-decoration: none"><span style="font-family: 'Bricolage Grotesque', sans-serif; font-size: 24px">Pourquoi des calques pour expliquer un accélérateur</span><span style="color: #a9a7a0">à écrire</span></a>
-<a href="#calque-notes" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding: 22px 0; border-top: 1px solid rgba(242,240,234,0.2); color: #f2f0ea; text-decoration: none"><span style="font-family: 'Bricolage Grotesque', sans-serif; font-size: 24px">Une noix, un citron, un fruit de la passion</span><span style="color: #a9a7a0">à écrire</span></a>
-<a href="#calque-notes" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding: 22px 0; border-top: 1px solid rgba(242,240,234,0.2); color: #f2f0ea; text-decoration: none"><span style="font-family: 'Bricolage Grotesque', sans-serif; font-size: 24px">−196 °C : une journée à l'azote liquide au TecDay</span><span style="color: #a9a7a0">à écrire</span></a>
-<a href="#calque-notes" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding: 22px 0; border-top: 1px solid rgba(242,240,234,0.2); border-bottom: 1px solid rgba(242,240,234,0.2); color: #f2f0ea; text-decoration: none"><span style="font-family: 'Bricolage Grotesque', sans-serif; font-size: 24px">Du neurofeedback à la médiation : ce que la recherche m'a appris</span><span style="color: #a9a7a0">à écrire</span></a>
-</div>
-</section>
-
-<footer id="contact" style="background: #f2f0ea; color: #0e1330; padding: 88px 32px 48px">
-<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px">
-<h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(40px, 6vw, 72px); letter-spacing: -0.03em; line-height: 1">On superpose nos idées ?</h2>
-<div style="display: flex; flex-wrap: wrap; gap: 12px">
-<a href="mailto:lou.planchamp@gmail.com" style="padding: 14px 22px; background: #0e1330; color: #f2f0ea; border-radius: 999px; text-decoration: none; font-weight: 600">lou.planchamp@gmail.com</a>
-<a href="https://www.linkedin.com/in/lou-planchamp/" style="padding: 14px 22px; border: 1.5px solid #0e1330; color: #0e1330; border-radius: 999px; text-decoration: none; font-weight: 600">LinkedIn</a>
-<a href="https://github.com/LouPlanchamp" style="padding: 14px 22px; border: 1.5px solid #0e1330; color: #0e1330; border-radius: 999px; text-decoration: none; font-weight: 600">GitHub</a>
-</div>
-<p style="margin: 32px 0 0; font-size: 14px; color: #4a4f66">© 2026 Lou Planchamp · elle/she</p>
+<p class="fine">© 2026 Lou Planchamp · elle/she · <a href="en/" hreflang="en" style="color:#1a5f70">English version</a></p>
 </div>
 </footer>
 
-</div>
 </body>
 </html>
