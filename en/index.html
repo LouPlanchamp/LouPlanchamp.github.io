@@ -42,7 +42,7 @@ p{margin:0;text-wrap:pretty}
 /* nav */
 nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:60px}
-.brand{font-family:Outfit,sans-serif;font-weight:700;font-size:18px;color:var(--ink);text-decoration:none}
+.brand{font-family:Outfit,sans-serif;font-weight:700;font-size:24px;letter-spacing:-.5px;color:var(--ink);text-decoration:none}
 .links{display:flex;gap:22px;align-items:center}
 .links a{color:var(--ink-2);text-decoration:none;font-size:14px;font-weight:500}
 .links a:hover{color:var(--accent)}
@@ -144,7 +144,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 <a class="skip" href="#main">Skip to content</a>
 <nav aria-label="Main navigation">
   <div class="wrap">
-    <a class="brand" href="#top">Lou Planchamp</a>
+    <a class="brand" href="#top" aria-label="Lou Planchamp, home">lou.</a>
     <div class="links">
       <a href="#projets">Projects</a>
       <a href="#competences">Skills</a>
